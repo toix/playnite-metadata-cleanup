@@ -14,6 +14,7 @@ You need:
 - **Playnite** for Windows.
 - The add-on **Metadata Utilities** (by HerrKnarz). In Playnite: main menu → **Add-ons…** → **Browse** → search "Metadata Utilities" → install → restart Playnite.
 - Optional, for the co-op tags: the add-on **Cooperative Modes Importer** (by darklinkpower), installed the same way.
+- Recommended: the metadata sources the rules were built for, see [Metadata sources that fit the rules](#metadata-sources-that-fit-the-rules).
 
 **Important:** this config replaces your whole Metadata Utilities config. Merge rules, unwanted lists or actions you made yourself are gone afterwards (step 3 keeps a backup). The merges and removals change your library's genres, tags, features and age ratings. To get removed values back, restore your old config (see Undo) and download metadata again.
 
@@ -82,15 +83,25 @@ Save a combination with the disk icon at the top of the filter panel, so it's on
 
 ## Metadata sources that fit the rules
 
-The rules know the spellings of these sources. In Playnite's metadata download settings (or the bulk "Download metadata" dialog), use this order:
+The rules know the spellings these sources deliver. Other sources still work, but bring spellings no rule covers. So install and set up these sources:
+
+| Source name in Playnite | Add-on to install (main menu → Add-ons… → Browse) | Setup |
+|---|---|---|
+| IGDB | none, built into Playnite | none |
+| Steam Store | **Universal Steam Metadata** (by Josef Nemec); also finds data for games from other stores | none |
+| Steam Tags | **Steam Tags Importer** (by Jeshibu) | none |
+| RAWG | **RAWG Metadata Provider** (by Jeshibu) | needs an API key, free for personal use: on [rawg.io/apidocs](https://rawg.io/apidocs) click **Get API Key**, sign in or create an account and copy the key. Paste it in main menu → **Add-ons…** → **Extensions settings** → **Metadata Sources** → **RAWG Metadata Provider** |
+| PCGamingWiki | **PCGamingWiki Metadata Provider** (by Jeshibu & sharkusmanch) | none |
+
+Then set the order per field in main menu → **Settings…** → **Metadata**, which applies to newly imported games, and again in main menu → **Library** → **Download Metadata…** when you update games in bulk:
 
 | Field | Sources, in this order |
 |---|---|
-| Genre | IGDB, RAWG |
+| Genres | IGDB, RAWG |
 | Features | IGDB, Steam Store, PCGamingWiki |
 | Tags | Steam Store, Steam Tags, RAWG |
 
-Other sources still work, but bring spellings the rules don't know.
+Playnite takes each field from the first source in the list that has a value for that field. Keep IGDB first for features: IGDB uses the same feature names for every game, whatever store it comes from.
 
 ## Undo
 
