@@ -1,0 +1,158 @@
+# class|type|target|sources separated by ;|reason
+# class: fixed = corrects a rule saved before this project; safe = same meaning; doubtful = merged, but open to review. Lines starting with # are skipped.
+
+fixed|genre|Simulator|Genre;Simulation;Simulationen;Simulator;City-Building;City building / construction simulation;Managerial / business simulation|Saved target is literally "Genre"; 283 games carry that genre
+fixed|genre|Role-playing (RPG)|RPG;Role Playing;Role-playing (RPG);Rollenspiel|Saved rule also merges RPG elements, which belongs on the Remove unwanted list
+fixed|tag|Local Multiplayer|Local Multiplayer;Split Screen;Shared/Split Screen PvP;Geteilter Bildschirm;Lokaler Multiplayer|Saved rule targets "Split Screen" and swallows 4 Player Local and Shared/Split Screen Co-op on every update. Local play needs no split screen
+fixed|tag|Local Co-Op|Local Co-Op;Shared/Split Screen Co-op;Lokaler Coop|Agreed; saved rule merged Shared/Split Screen Co-op into Split Screen
+fixed|tag|Strategy|Strategy;Strategie;Stratégie|Saved target is the German "Strategie"
+fixed|genre|Sport|Sports|Agreed, not saved
+
+safe|genre|Platform|Platformer|RAWG name for IGDB's Platform
+safe|genre|Racing|Racing / Driving;Rennspiele|MobyGames name, German
+safe|genre|Adventure|Abenteuer|German
+safe|genre|Card & Board Game|Card|RAWG name
+safe|genre|MOBA|MOBA (Multiplayer Online Battle Arena)|Abbreviation plus full name, both in the library already; target is the source's own name (no rename)
+
+safe|tag|Role-playing (RPG)|RPG;role-playing;Rollenspiel|Same name as the IGDB genre; RAWG spelling, German
+safe|tag|RTS|Echtzeitstrategie;Real Time Strategy (RTS)|Same name as the IGDB genre; Echtzeitstrategie is Steam's German name; target is the source's own name (no rename)
+safe|tag|Science Fiction (Sci-Fi)|Sci-Fi;Science Fiction;[Themen] Sci-fi;Sci-fi|Abbreviation plus full name; Sci-Fi is Steam's German spelling
+safe|tag|Massively Multiplayer|MMO;Massively Multiplayer (MMO)|Abbreviation plus full name; MMO is Steam's German name; target is the source's own name (no rename)
+safe|tag|Player versus Player (PvP)|PvP;Online PvP;LAN PvP;versus|Versus filter; same as Online Co-Op → Co-op
+safe|tag|Multiplayer|Online multiplayer|All four games already carry Multiplayer
+safe|tag|Singleplayer|Einzelspieler|Steam's German name
+safe|tag|Point & Click|Point-and-click;Point-&-Click|Steam delivers the English name; older spellings merge into it
+safe|tag|Side Scroller|Sidescroller|Steam delivers the English name; older spellings merge into it
+safe|tag|Survival Horror|Survival-Horror|Steam delivers the English name; older spellings merge into it
+safe|tag|Action Roguelike|Action-Roguelike|Steam delivers the English name; older spellings merge into it
+safe|tag|Souls-like|Soulslike|Steam delivers the English name; older spellings merge into it
+safe|tag|Twin Stick Shooter|Twin-Stick-Shooter|Steam delivers the English name; older spellings merge into it
+safe|tag|Level Editor|Includes level editor;Level-Editor|Steam delivers the English name; older spellings merge into it
+safe|tag|Quick-Time Events|Quick-Time-Events|Steam delivers the English name; older spellings merge into it
+safe|tag|Free to Play|Free-to-play|Steam delivers the English name; older spellings merge into it
+safe|tag|Looter Shooter|Looter-Shooter|Steam's German name
+safe|tag|Pixel Graphics|Pixel-Art|Steam's German name
+safe|tag|Escape Room|Escape Game|Steam's German name
+safe|tag|Base Building|Basenbau|Steam's German name
+safe|tag|Family Friendly|Familienfreundlich|Steam's German name
+safe|tag|Cooking|Kochen|Steam's German name
+safe|tag|War|Krieg|Steam's German name
+safe|tag|Nudity|Nacktheit|Steam's German name
+safe|tag|Post-apocalyptic|Postapokalyptisch|Steam's German name
+safe|tag|Vampires|Vampire|Steam's German name
+safe|tag|Space|Weltraum;[Themen] Space|Steam's German name, GOG prefix
+safe|tag|Real-time|Echtzeit;[Pacing] Real-time|Steam's German name, GOG prefix
+safe|tag|Turn-based|Rundenbasiert;[Pacing] Turn-based|Steam's German name, GOG prefix
+safe|tag|Historical|Historisch;[Themen] Historical;historical events;history|Steam's German name, GOG prefix, RAWG spellings
+safe|tag|Atmospheric|Atmosphärisch|Steam's German name
+safe|tag|Science|Wissenschaft|Steam's German name
+safe|tag|Magic|Magie|Steam's German name
+safe|tag|Adventure|Abenteuer|Steam's German name
+safe|tag|Isometric|Isometrisch;[Perspektiven] Isometric|Steam's German name, GOG prefix
+safe|tag|Board Game|Brettspiel|Steam's German name
+safe|tag|Dark|Düster|Steam's German name
+safe|tag|Funny|Comedy;Humor;humor|Same meaning; Humor is Steam's German name for Comedy, humor its RAWG spelling; bigger tag wins
+safe|tag|Logic|Logik|Steam's German name
+safe|tag|Puzzle|Rätsel;puzzles|Steam's German name, plural
+safe|tag|Puzzle Platformer|Rätsel-Plattformer|Steam's German name
+safe|tag|Classic|Klassisch|German; all seven are older games or "Classic" editions
+safe|tag|Open World|Offene Spielwelt|German
+safe|tag|Stealth|Schleichen|German
+safe|tag|Great Soundtrack|Toller Soundtrack|German
+safe|tag|Choices Matter|Entscheidungen Zählen|German
+safe|tag|Difficult|Schwierig|German
+safe|tag|Survival|Überleben|German
+safe|tag|First-person|[Perspektiven] First-person|GOG prefix
+safe|tag|Third Person|[Perspektiven] Third-person;3rd-Person Perspective|GOG prefix, MobyGames name
+safe|tag|Top-Down|[Perspektiven] Top-down view;[Perspektiven] Bird's-eye view|GOG prefix; bird's-eye is top-down
+safe|tag|Fantasy|[Themen] Fantasy|GOG prefix
+safe|tag|Horror|[Themen] Horror|GOG prefix
+safe|tag|Cyberpunk|[Themen] Cyberpunk|GOG prefix
+safe|tag|Realistic|[Kunst Stil] Realistic|GOG prefix
+safe|tag|Cartoony|Cartoon;[Kunst Stil] Cartoon|Same meaning; GOG prefix; bigger tag wins
+safe|tag|Stylized|[Kunst Stil] Stylized|GOG prefix
+safe|tag|Point and select|[Kontrollen] Point and select|GOG prefix
+safe|tag|[Kontrollen] Direct control|Direct control|GOG prefix; target is the source's own name (no rename)
+safe|tag|World War II|ww2;wwii;world-war-2;world-war-two;second-world-war;[Themen] World War II|RAWG spellings, GOG prefix
+safe|tag|World War I|ww1|RAWG spelling
+safe|tag|Assassins|Assassin|Steam has only Assassins
+safe|tag|Tanks|Tank|Singular
+safe|tag|Spaceships|spaceship|Singular
+safe|tag|Horses|horse|Singular
+safe|tag|Exploration|explore|RAWG word
+safe|tag|Noir|noire|RAWG spelling
+safe|tag|Offroad|Off-roading|Same meaning
+safe|tag|Sokoban|Soko-Ban / Sokoban variants|MobyGames name
+safe|tag|Trading Card Game|collectible-card-game|RAWG spelling
+safe|tag|Football (Soccer)|Football;Soccer|Both only on FIFA 17 and FIFA 19
+safe|tag|Dragons|Fantasy creatures: Dragons|MobyGames prefix
+safe|tag|Gambling|Gameplay feature: Gambling|MobyGames prefix
+safe|tag|Procedural Generation|Games with randomly generated environments|MobyGames name
+safe|tag|Female Protagonist|Protagonist: Female|MobyGames name
+
+safe|feature|Co-Operative|Co-Op;Koop;Online Co-Op;Online Co-Op Multiplayer;Online Multiplayer: Co-op;LAN Multiplayer: Co-op|Co-op filter; IGDB's name; same as Online Co-Op → Co-op for tags
+safe|feature|Split Screen|Shared/Split Screen;Shared/Split Screen Pvp;Shared/Split Screen PvP;Local Multiplayer: 2;Local Multiplayer: Versus;Offline Versus Multiplayer;Local Multiplayer|Local filter, same name as the tag; local play needs no split screen; target is the source's own name (no rename)
+safe|feature|Local Co-Op|Shared/Split Screen Co-Op;Local Multiplayer: Co-op;Offline Co-Op Multiplayer|Same as the tag rule
+safe|feature|Player versus Player (PvP)|Pvp;Online-Pvp;Online Versus Multiplayer;Online Multiplayer: Versus;LAN Multiplayer: Versus|Versus filter, same name as the tag
+safe|feature|Multiplayer|Mehrspieler;Online Multiplayer|German; generic online multiplayer
+safe|feature|Single Player|Einzelspieler|German
+safe|feature|Cross-Platform Multiplayer|Plattformübergreifender Mehrspieler|Steam's German name
+safe|feature|Massively Multiplayer Online (MMO)|MMO|Abbreviation
+safe|feature|Video: Ray tracing|Ray Tracing|PCGamingWiki prefix; target is the source's own name (no rename)
+safe|feature|VR|VR Supported;Unterstützt VR|Same meaning, German
+safe|feature|VR Only|Nur VR|German
+
+doubtful|genre|Shooter|FPS|Subgenre; IGDB has no FPS genre, and the next IGDB download likely fixes the one game anyway
+doubtful|tag|Story Rich|Spannende Geschichte;Story|"Spannende Geschichte" means "exciting story" (Steam's German for Story Rich is "Komplexe Handlung"); RAWG's "Story" may only mean "has a story"
+doubtful|tag|Female Protagonist|Protagonist: Female (option)|Diablo II, Jazz Jackrabbit 2: a female character is one choice
+doubtful|tag|Casual|Leicht|Means "easy"; Steam has no Easy tag
+doubtful|tag|Singleplayer|Solo|Order & Chaos Duels; may mean a solo mode of a PvP game
+doubtful|tag|Detective|[Themen] Detective/mystery|Holds two meanings, Detective and Mystery
+doubtful|tag|Hunting|hunt|RAWG word
+doubtful|tag|Racing|race|RAWG word
+doubtful|tag|Driving|drive|RAWG word
+doubtful|tag|Fighting|fight|RAWG word; may mean combat, not the fighting-game genre
+doubtful|tag|Dialogue Heavy|dialogue;Conversation|RAWG words; may only mean "has dialogue"
+doubtful|tag|Perma Death|Gameplay feature: Optional permadeath / permanent death|Optional only
+
+# Added 2026-12-31 after the exclude review; target is the value with more games
+safe|tag|Moddable|Steam Workshop|Same meaning
+safe|tag|Classic|Cult Classic|Same meaning; joins the Klassisch rule
+safe|tag|Modern|Contemporary|Same meaning
+safe|tag|Animals|Animals: Rabbits / Hares|MobyGames prefix
+safe|tag|Racing|Track racing;Street racing|Kinds of racing
+safe|tag|Indie|indie-game|RAWG spelling
+safe|tag|Relaxing|Relaxed|Same meaning
+safe|tag|Pirates|Piracy|Same meaning
+safe|tag|Class-Based|Classes|Same meaning
+safe|tag|Gore|Blood|Same meaning
+safe|tag|Space Sim|[Fahrzeuge] Space flight|GOG prefix
+safe|tag|Inventory Management|Gameplay feature: Grid Inventory|MobyGames prefix
+safe|tag|Utilities|tool|RAWG word
+safe|tag|Realistic|reality-based|RAWG word
+safe|feature|Workshop|Mods|Both mean mod support
+safe|feature|VR Motion Controllers|Tracked Controller Support|Steam's name for VR motion controllers; same count, clearer name
+safe|feature|Full Controller Support|Controller Support|Same filter
+safe|feature|Local Co-Op: 3+ Players|Local Co-Op: 3 Players;Local Co-Op: 4 Players;Local Co-Op: 5 Players;Local Co-Op: 6 Players;Local Co-Op: 8 Players|One filter value for 3 or more local co-op players (co-op add-on)
+safe|tag|Female Protagonist|Протагонистка|Russian Steam name
+safe|tag|Animals|rabbit|RAWG word
+safe|tag|Simulation|simulator|RAWG word
+
+# Round 3, 2026-12-31: synonyms checked against the games where the tags disagree
+safe|tag|Roguelike|Roguelite|Same meaning; bigger tag wins
+safe|tag|Dark Humor|Dark Comedy|Same meaning; bigger tag wins
+safe|tag|Story Rich|Narrative;Narration|Same meaning; bigger tag wins
+safe|tag|Spectacle fighter|Character Action Game|Same meaning; bigger tag wins
+safe|tag|Cozy|Wholesome|Same meaning; bigger tag wins
+safe|tag|party-game|party|Same meaning; bigger tag wins
+safe|tag|Retro|nostalgia|Same meaning; bigger tag wins
+fixed|genre|Turn-based strategy (TBS)|Turn-Based Strategy;Turn-based strategy (TBS)|IGDB's name; Turn-based tactics (TBT) and the RTS rule with Real-time tactics (RTT) removed: tactics stay apart from strategy
+
+# Rules saved before this project, kept as they are
+safe|tag|Co-op|coop;co-op multiplayer;cooperative;Co-operative;Online Co-Op|Same meaning; online co-op is co-op
+safe|genre|Strategy|Strategie;Strategy / tactics|German, MobyGames name
+safe|developer|10tons|10tons Entertainment|Company name with and without suffix
+safe|developer|The Gentlebros|The Gentlebros Pte|Company name with and without suffix
+safe|developer|Arc System Works Co.|Arc System Works|Company name with and without suffix
+safe|publisher|34BigThings srl|34BigThings|Company name with and without suffix
+safe|series|Star Wars: Battlefront|Star Wars Battlefront|Spelling

@@ -1,0 +1,3357 @@
+{
+  "AddRemovedToUnwanted": false,
+  "AlwaysSaveManualMergeRules": false,
+  "ConditionActionWindowHeight": 600,
+  "ConditionActionWindowWidth": 1000,
+  "ConditionalActions": [
+    {
+      "Actions": [
+        {
+          "ActionType": 0,
+          "DateValue": "0001-01-01T00:00:00",
+          "IntValue": 0,
+          "UlongValue": 0,
+          "Type": 4,
+          "Name": "Co-op Campaign"
+        }
+      ],
+      "CanBeExecutedManually": true,
+      "Conditions": [
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Co-Op Extras: Co-Op Campaign"
+        }
+      ],
+      "Enabled": true,
+      "ExecuteOnNewBeforeMetadata": false,
+      "FalseActions": [],
+      "IgnoreConditionOnManual": false,
+      "Name": "Co-op campaign tag from co-op data",
+      "SortNo": 1,
+      "Type": 1
+    },
+    {
+      "Actions": [
+        {
+          "ActionType": 0,
+          "DateValue": "0001-01-01T00:00:00",
+          "IntValue": 0,
+          "UlongValue": 0,
+          "Type": 4,
+          "Name": "Local Co-Op"
+        },
+        {
+          "ActionType": 0,
+          "DateValue": "0001-01-01T00:00:00",
+          "IntValue": 0,
+          "UlongValue": 0,
+          "Type": 4,
+          "Name": "Local Multiplayer"
+        }
+      ],
+      "CanBeExecutedManually": true,
+      "Conditions": [
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Local Co-Op: 2 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Local Co-Op: 3+ Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Co-Op Extras: Splitscreen"
+        }
+      ],
+      "Enabled": true,
+      "ExecuteOnNewBeforeMetadata": false,
+      "FalseActions": [],
+      "IgnoreConditionOnManual": false,
+      "Name": "Local play tags from co-op data",
+      "SortNo": 2,
+      "Type": 1
+    },
+    {
+      "Actions": [
+        {
+          "ActionType": 0,
+          "DateValue": "0001-01-01T00:00:00",
+          "IntValue": 0,
+          "UlongValue": 0,
+          "Type": 4,
+          "Name": "Co-op"
+        }
+      ],
+      "CanBeExecutedManually": true,
+      "Conditions": [
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Co-Operative"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 10 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 100 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 12 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 16 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 2 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 20 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 3 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 30 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 32 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 4 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 5 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 500 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 6 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 8 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Online Co-Op: 9 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Local Co-Op: 2 Players"
+        },
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 1,
+          "Name": "Local Co-Op: 3+ Players"
+        }
+      ],
+      "Enabled": true,
+      "ExecuteOnNewBeforeMetadata": false,
+      "FalseActions": [],
+      "IgnoreConditionOnManual": false,
+      "Name": "Co-op tag from co-op data",
+      "SortNo": 3,
+      "Type": 1
+    },
+    {
+      "Actions": [
+        {
+          "ActionType": 0,
+          "DateValue": "0001-01-01T00:00:00",
+          "IntValue": 0,
+          "UlongValue": 0,
+          "Type": 4,
+          "Name": "Turn-based"
+        }
+      ],
+      "CanBeExecutedManually": true,
+      "Conditions": [
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 4,
+          "Name": "Turn-Based Combat"
+        }
+      ],
+      "Enabled": true,
+      "ExecuteOnNewBeforeMetadata": false,
+      "FalseActions": [],
+      "IgnoreConditionOnManual": false,
+      "Name": "Turn-based tag from Turn-Based Combat",
+      "SortNo": 4,
+      "Type": 1
+    },
+    {
+      "Actions": [
+        {
+          "ActionType": 0,
+          "DateValue": "0001-01-01T00:00:00",
+          "IntValue": 0,
+          "UlongValue": 0,
+          "Type": 4,
+          "Name": "War"
+        }
+      ],
+      "CanBeExecutedManually": true,
+      "Conditions": [
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 4,
+          "Name": "Military"
+        }
+      ],
+      "Enabled": true,
+      "ExecuteOnNewBeforeMetadata": false,
+      "FalseActions": [],
+      "IgnoreConditionOnManual": false,
+      "Name": "War tag from Military",
+      "SortNo": 5,
+      "Type": 1
+    },
+    {
+      "Actions": [
+        {
+          "ActionType": 0,
+          "DateValue": "0001-01-01T00:00:00",
+          "IntValue": 0,
+          "UlongValue": 0,
+          "Type": 4,
+          "Name": "Roguelike"
+        }
+      ],
+      "CanBeExecutedManually": true,
+      "Conditions": [
+        {
+          "Comparator": 0,
+          "ConditionPropertyType": 0,
+          "Type": 4,
+          "Name": "Action Roguelike"
+        }
+      ],
+      "Enabled": true,
+      "ExecuteOnNewBeforeMetadata": false,
+      "FalseActions": [],
+      "IgnoreConditionOnManual": false,
+      "Name": "Roguelike tag from Action Roguelike",
+      "SortNo": 6,
+      "Type": 1
+    }
+  ],
+  "EditorWindowHeight": 1024,
+  "EditorWindowWidth": 1923,
+  "FilterTypes": [
+    {
+      "Selected": true,
+      "Type": 5
+    },
+    {
+      "Selected": true,
+      "Type": 6
+    },
+    {
+      "Selected": true,
+      "Type": 1
+    },
+    {
+      "Selected": true,
+      "Type": 2
+    },
+    {
+      "Selected": true,
+      "Type": 0
+    },
+    {
+      "Selected": true,
+      "Type": 7
+    },
+    {
+      "Selected": true,
+      "Type": 8
+    },
+    {
+      "Selected": true,
+      "Type": 12
+    },
+    {
+      "Selected": true,
+      "Type": 4
+    },
+    {
+      "Selected": true,
+      "Type": 3
+    }
+  ],
+  "GameGridShowCompletionStatus": true,
+  "GameGridShowHidden": false,
+  "GameGridShowPlatform": true,
+  "GameGridShowReleaseYear": true,
+  "GameSearchWindowHeight": 700,
+  "GameSearchWindowWidth": 700,
+  "IgnoreHiddenGamesInGameCount": false,
+  "MergeMetadataOnMetadataUpdate": true,
+  "MergeRules": [
+    {
+      "SourceObjects": [
+        {
+          "Type": 6,
+          "Name": "10tons"
+        },
+        {
+          "Type": 6,
+          "Name": "10tons Entertainment"
+        }
+      ],
+      "Type": 6,
+      "Name": "10tons"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 6,
+          "Name": "The Gentlebros"
+        },
+        {
+          "Type": 6,
+          "Name": "The Gentlebros Pte"
+        }
+      ],
+      "Type": 6,
+      "Name": "The Gentlebros"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 6,
+          "Name": "Arc System Works"
+        },
+        {
+          "Type": 6,
+          "Name": "Arc System Works Co."
+        }
+      ],
+      "Type": 6,
+      "Name": "Arc System Works Co."
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 8,
+          "Name": "34BigThings srl"
+        },
+        {
+          "Type": 8,
+          "Name": "34BigThings"
+        }
+      ],
+      "Type": 8,
+      "Name": "34BigThings srl"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 3,
+          "Name": "Star Wars Battlefront"
+        },
+        {
+          "Type": 3,
+          "Name": "Star Wars: Battlefront"
+        }
+      ],
+      "Type": 3,
+      "Name": "Star Wars: Battlefront"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "coop"
+        },
+        {
+          "Type": 4,
+          "Name": "Co-op"
+        },
+        {
+          "Type": 4,
+          "Name": "co-op multiplayer"
+        },
+        {
+          "Type": 4,
+          "Name": "cooperative"
+        },
+        {
+          "Type": 4,
+          "Name": "Co-operative"
+        },
+        {
+          "Type": 4,
+          "Name": "Online Co-Op"
+        }
+      ],
+      "Type": 4,
+      "Name": "Co-op"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "Strategie"
+        },
+        {
+          "Type": 2,
+          "Name": "Strategy"
+        },
+        {
+          "Type": 2,
+          "Name": "Strategy / tactics"
+        }
+      ],
+      "Type": 2,
+      "Name": "Strategy"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "Genre"
+        },
+        {
+          "Type": 2,
+          "Name": "Simulation"
+        },
+        {
+          "Type": 2,
+          "Name": "Simulationen"
+        },
+        {
+          "Type": 2,
+          "Name": "Simulator"
+        },
+        {
+          "Type": 2,
+          "Name": "City-Building"
+        },
+        {
+          "Type": 2,
+          "Name": "City building / construction simulation"
+        },
+        {
+          "Type": 2,
+          "Name": "Managerial / business simulation"
+        }
+      ],
+      "Type": 2,
+      "Name": "Simulator"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "RPG"
+        },
+        {
+          "Type": 2,
+          "Name": "Role Playing"
+        },
+        {
+          "Type": 2,
+          "Name": "Role-playing (RPG)"
+        },
+        {
+          "Type": 2,
+          "Name": "Rollenspiel"
+        }
+      ],
+      "Type": 2,
+      "Name": "Role-playing (RPG)"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "Turn-Based Strategy"
+        },
+        {
+          "Type": 2,
+          "Name": "Turn-based strategy (TBS)"
+        }
+      ],
+      "Type": 2,
+      "Name": "Turn-based strategy (TBS)"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Local Multiplayer"
+        },
+        {
+          "Type": 4,
+          "Name": "Split Screen"
+        },
+        {
+          "Type": 4,
+          "Name": "Shared/Split Screen PvP"
+        },
+        {
+          "Type": 4,
+          "Name": "Geteilter Bildschirm"
+        },
+        {
+          "Type": 4,
+          "Name": "Lokaler Multiplayer"
+        }
+      ],
+      "Type": 4,
+      "Name": "Local Multiplayer"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Local Co-Op"
+        },
+        {
+          "Type": 4,
+          "Name": "Shared/Split Screen Co-op"
+        },
+        {
+          "Type": 4,
+          "Name": "Lokaler Coop"
+        }
+      ],
+      "Type": 4,
+      "Name": "Local Co-Op"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Strategy"
+        },
+        {
+          "Type": 4,
+          "Name": "Strategie"
+        },
+        {
+          "Type": 4,
+          "Name": "Stratégie"
+        }
+      ],
+      "Type": 4,
+      "Name": "Strategy"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "Sports"
+        }
+      ],
+      "Type": 2,
+      "Name": "Sport"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "Platformer"
+        }
+      ],
+      "Type": 2,
+      "Name": "Platform"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "Racing / Driving"
+        },
+        {
+          "Type": 2,
+          "Name": "Rennspiele"
+        }
+      ],
+      "Type": 2,
+      "Name": "Racing"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "Abenteuer"
+        }
+      ],
+      "Type": 2,
+      "Name": "Adventure"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "Card"
+        }
+      ],
+      "Type": 2,
+      "Name": "Card & Board Game"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "MOBA (Multiplayer Online Battle Arena)"
+        }
+      ],
+      "Type": 2,
+      "Name": "MOBA"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "RPG"
+        },
+        {
+          "Type": 4,
+          "Name": "role-playing"
+        },
+        {
+          "Type": 4,
+          "Name": "Rollenspiel"
+        }
+      ],
+      "Type": 4,
+      "Name": "Role-playing (RPG)"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Echtzeitstrategie"
+        },
+        {
+          "Type": 4,
+          "Name": "Real Time Strategy (RTS)"
+        }
+      ],
+      "Type": 4,
+      "Name": "RTS"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Sci-Fi"
+        },
+        {
+          "Type": 4,
+          "Name": "Science Fiction"
+        },
+        {
+          "Type": 4,
+          "Name": "[Themen] Sci-fi"
+        },
+        {
+          "Type": 4,
+          "Name": "Sci-fi"
+        }
+      ],
+      "Type": 4,
+      "Name": "Science Fiction (Sci-Fi)"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "MMO"
+        },
+        {
+          "Type": 4,
+          "Name": "Massively Multiplayer (MMO)"
+        }
+      ],
+      "Type": 4,
+      "Name": "Massively Multiplayer"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "PvP"
+        },
+        {
+          "Type": 4,
+          "Name": "Online PvP"
+        },
+        {
+          "Type": 4,
+          "Name": "LAN PvP"
+        },
+        {
+          "Type": 4,
+          "Name": "versus"
+        }
+      ],
+      "Type": 4,
+      "Name": "Player versus Player (PvP)"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Online multiplayer"
+        }
+      ],
+      "Type": 4,
+      "Name": "Multiplayer"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Einzelspieler"
+        },
+        {
+          "Type": 4,
+          "Name": "Solo"
+        }
+      ],
+      "Type": 4,
+      "Name": "Singleplayer"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Point-and-click"
+        },
+        {
+          "Type": 4,
+          "Name": "Point-&-Click"
+        }
+      ],
+      "Type": 4,
+      "Name": "Point & Click"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Sidescroller"
+        }
+      ],
+      "Type": 4,
+      "Name": "Side Scroller"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Survival-Horror"
+        }
+      ],
+      "Type": 4,
+      "Name": "Survival Horror"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Action-Roguelike"
+        }
+      ],
+      "Type": 4,
+      "Name": "Action Roguelike"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Soulslike"
+        }
+      ],
+      "Type": 4,
+      "Name": "Souls-like"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Twin-Stick-Shooter"
+        }
+      ],
+      "Type": 4,
+      "Name": "Twin Stick Shooter"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Includes level editor"
+        },
+        {
+          "Type": 4,
+          "Name": "Level-Editor"
+        }
+      ],
+      "Type": 4,
+      "Name": "Level Editor"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Quick-Time-Events"
+        }
+      ],
+      "Type": 4,
+      "Name": "Quick-Time Events"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Free-to-play"
+        }
+      ],
+      "Type": 4,
+      "Name": "Free to Play"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Looter-Shooter"
+        }
+      ],
+      "Type": 4,
+      "Name": "Looter Shooter"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Pixel-Art"
+        }
+      ],
+      "Type": 4,
+      "Name": "Pixel Graphics"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Escape Game"
+        }
+      ],
+      "Type": 4,
+      "Name": "Escape Room"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Basenbau"
+        }
+      ],
+      "Type": 4,
+      "Name": "Base Building"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Familienfreundlich"
+        }
+      ],
+      "Type": 4,
+      "Name": "Family Friendly"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Kochen"
+        }
+      ],
+      "Type": 4,
+      "Name": "Cooking"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Krieg"
+        }
+      ],
+      "Type": 4,
+      "Name": "War"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Nacktheit"
+        }
+      ],
+      "Type": 4,
+      "Name": "Nudity"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Postapokalyptisch"
+        }
+      ],
+      "Type": 4,
+      "Name": "Post-apocalyptic"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Vampire"
+        }
+      ],
+      "Type": 4,
+      "Name": "Vampires"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Weltraum"
+        },
+        {
+          "Type": 4,
+          "Name": "[Themen] Space"
+        }
+      ],
+      "Type": 4,
+      "Name": "Space"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Echtzeit"
+        },
+        {
+          "Type": 4,
+          "Name": "[Pacing] Real-time"
+        }
+      ],
+      "Type": 4,
+      "Name": "Real-time"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Rundenbasiert"
+        },
+        {
+          "Type": 4,
+          "Name": "[Pacing] Turn-based"
+        }
+      ],
+      "Type": 4,
+      "Name": "Turn-based"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Historisch"
+        },
+        {
+          "Type": 4,
+          "Name": "[Themen] Historical"
+        },
+        {
+          "Type": 4,
+          "Name": "historical events"
+        },
+        {
+          "Type": 4,
+          "Name": "history"
+        }
+      ],
+      "Type": 4,
+      "Name": "Historical"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Atmosphärisch"
+        }
+      ],
+      "Type": 4,
+      "Name": "Atmospheric"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Wissenschaft"
+        }
+      ],
+      "Type": 4,
+      "Name": "Science"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Magie"
+        }
+      ],
+      "Type": 4,
+      "Name": "Magic"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Abenteuer"
+        }
+      ],
+      "Type": 4,
+      "Name": "Adventure"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Isometrisch"
+        },
+        {
+          "Type": 4,
+          "Name": "[Perspektiven] Isometric"
+        }
+      ],
+      "Type": 4,
+      "Name": "Isometric"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Brettspiel"
+        }
+      ],
+      "Type": 4,
+      "Name": "Board Game"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Düster"
+        }
+      ],
+      "Type": 4,
+      "Name": "Dark"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Humor"
+        },
+        {
+          "Type": 4,
+          "Name": "humor"
+        },
+        {
+          "Type": 4,
+          "Name": "Comedy"
+        }
+      ],
+      "Type": 4,
+      "Name": "Funny"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Logik"
+        }
+      ],
+      "Type": 4,
+      "Name": "Logic"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Rätsel"
+        },
+        {
+          "Type": 4,
+          "Name": "puzzles"
+        }
+      ],
+      "Type": 4,
+      "Name": "Puzzle"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Rätsel-Plattformer"
+        }
+      ],
+      "Type": 4,
+      "Name": "Puzzle Platformer"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Klassisch"
+        },
+        {
+          "Type": 4,
+          "Name": "Cult Classic"
+        }
+      ],
+      "Type": 4,
+      "Name": "Classic"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Offene Spielwelt"
+        }
+      ],
+      "Type": 4,
+      "Name": "Open World"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Schleichen"
+        }
+      ],
+      "Type": 4,
+      "Name": "Stealth"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Toller Soundtrack"
+        }
+      ],
+      "Type": 4,
+      "Name": "Great Soundtrack"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Entscheidungen Zählen"
+        }
+      ],
+      "Type": 4,
+      "Name": "Choices Matter"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Schwierig"
+        }
+      ],
+      "Type": 4,
+      "Name": "Difficult"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Überleben"
+        }
+      ],
+      "Type": 4,
+      "Name": "Survival"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Perspektiven] First-person"
+        }
+      ],
+      "Type": 4,
+      "Name": "First-person"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Perspektiven] Third-person"
+        },
+        {
+          "Type": 4,
+          "Name": "3rd-Person Perspective"
+        }
+      ],
+      "Type": 4,
+      "Name": "Third Person"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Perspektiven] Top-down view"
+        },
+        {
+          "Type": 4,
+          "Name": "[Perspektiven] Bird's-eye view"
+        }
+      ],
+      "Type": 4,
+      "Name": "Top-Down"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Themen] Fantasy"
+        }
+      ],
+      "Type": 4,
+      "Name": "Fantasy"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Themen] Horror"
+        }
+      ],
+      "Type": 4,
+      "Name": "Horror"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Themen] Cyberpunk"
+        }
+      ],
+      "Type": 4,
+      "Name": "Cyberpunk"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Kunst Stil] Realistic"
+        },
+        {
+          "Type": 4,
+          "Name": "reality-based"
+        }
+      ],
+      "Type": 4,
+      "Name": "Realistic"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Kunst Stil] Cartoon"
+        },
+        {
+          "Type": 4,
+          "Name": "Cartoon"
+        }
+      ],
+      "Type": 4,
+      "Name": "Cartoony"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Kunst Stil] Stylized"
+        }
+      ],
+      "Type": 4,
+      "Name": "Stylized"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Kontrollen] Point and select"
+        }
+      ],
+      "Type": 4,
+      "Name": "Point and select"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Direct control"
+        }
+      ],
+      "Type": 4,
+      "Name": "[Kontrollen] Direct control"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "ww2"
+        },
+        {
+          "Type": 4,
+          "Name": "wwii"
+        },
+        {
+          "Type": 4,
+          "Name": "world-war-2"
+        },
+        {
+          "Type": 4,
+          "Name": "world-war-two"
+        },
+        {
+          "Type": 4,
+          "Name": "second-world-war"
+        },
+        {
+          "Type": 4,
+          "Name": "[Themen] World War II"
+        }
+      ],
+      "Type": 4,
+      "Name": "World War II"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "ww1"
+        }
+      ],
+      "Type": 4,
+      "Name": "World War I"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Assassin"
+        }
+      ],
+      "Type": 4,
+      "Name": "Assassins"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Tank"
+        }
+      ],
+      "Type": 4,
+      "Name": "Tanks"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "spaceship"
+        }
+      ],
+      "Type": 4,
+      "Name": "Spaceships"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "horse"
+        }
+      ],
+      "Type": 4,
+      "Name": "Horses"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "explore"
+        }
+      ],
+      "Type": 4,
+      "Name": "Exploration"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "noire"
+        }
+      ],
+      "Type": 4,
+      "Name": "Noir"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Off-roading"
+        }
+      ],
+      "Type": 4,
+      "Name": "Offroad"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Soko-Ban / Sokoban variants"
+        }
+      ],
+      "Type": 4,
+      "Name": "Sokoban"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "collectible-card-game"
+        }
+      ],
+      "Type": 4,
+      "Name": "Trading Card Game"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Football"
+        },
+        {
+          "Type": 4,
+          "Name": "Soccer"
+        }
+      ],
+      "Type": 4,
+      "Name": "Football (Soccer)"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Fantasy creatures: Dragons"
+        }
+      ],
+      "Type": 4,
+      "Name": "Dragons"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Gameplay feature: Gambling"
+        }
+      ],
+      "Type": 4,
+      "Name": "Gambling"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Games with randomly generated environments"
+        }
+      ],
+      "Type": 4,
+      "Name": "Procedural Generation"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Protagonist: Female"
+        },
+        {
+          "Type": 4,
+          "Name": "Protagonist: Female (option)"
+        },
+        {
+          "Type": 4,
+          "Name": "Протагонистка"
+        }
+      ],
+      "Type": 4,
+      "Name": "Female Protagonist"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Co-Op"
+        },
+        {
+          "Type": 1,
+          "Name": "Koop"
+        },
+        {
+          "Type": 1,
+          "Name": "Online Co-Op"
+        },
+        {
+          "Type": 1,
+          "Name": "Online Co-Op Multiplayer"
+        },
+        {
+          "Type": 1,
+          "Name": "Online Multiplayer: Co-op"
+        },
+        {
+          "Type": 1,
+          "Name": "LAN Multiplayer: Co-op"
+        }
+      ],
+      "Type": 1,
+      "Name": "Co-Operative"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Shared/Split Screen"
+        },
+        {
+          "Type": 1,
+          "Name": "Shared/Split Screen Pvp"
+        },
+        {
+          "Type": 1,
+          "Name": "Local Multiplayer: 2"
+        },
+        {
+          "Type": 1,
+          "Name": "Local Multiplayer: Versus"
+        },
+        {
+          "Type": 1,
+          "Name": "Offline Versus Multiplayer"
+        },
+        {
+          "Type": 1,
+          "Name": "Shared/Split Screen PvP"
+        },
+        {
+          "Type": 1,
+          "Name": "Local Multiplayer"
+        }
+      ],
+      "Type": 1,
+      "Name": "Split Screen"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Shared/Split Screen Co-Op"
+        },
+        {
+          "Type": 1,
+          "Name": "Local Multiplayer: Co-op"
+        },
+        {
+          "Type": 1,
+          "Name": "Offline Co-Op Multiplayer"
+        }
+      ],
+      "Type": 1,
+      "Name": "Local Co-Op"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Pvp"
+        },
+        {
+          "Type": 1,
+          "Name": "Online-Pvp"
+        },
+        {
+          "Type": 1,
+          "Name": "Online Versus Multiplayer"
+        },
+        {
+          "Type": 1,
+          "Name": "Online Multiplayer: Versus"
+        },
+        {
+          "Type": 1,
+          "Name": "LAN Multiplayer: Versus"
+        }
+      ],
+      "Type": 1,
+      "Name": "Player versus Player (PvP)"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Mehrspieler"
+        },
+        {
+          "Type": 1,
+          "Name": "Online Multiplayer"
+        }
+      ],
+      "Type": 1,
+      "Name": "Multiplayer"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Einzelspieler"
+        }
+      ],
+      "Type": 1,
+      "Name": "Single Player"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Plattformübergreifender Mehrspieler"
+        }
+      ],
+      "Type": 1,
+      "Name": "Cross-Platform Multiplayer"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "MMO"
+        }
+      ],
+      "Type": 1,
+      "Name": "Massively Multiplayer Online (MMO)"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Ray Tracing"
+        }
+      ],
+      "Type": 1,
+      "Name": "Video: Ray tracing"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "VR Supported"
+        },
+        {
+          "Type": 1,
+          "Name": "Unterstützt VR"
+        }
+      ],
+      "Type": 1,
+      "Name": "VR"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Nur VR"
+        }
+      ],
+      "Type": 1,
+      "Name": "VR Only"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 2,
+          "Name": "FPS"
+        }
+      ],
+      "Type": 2,
+      "Name": "Shooter"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Spannende Geschichte"
+        },
+        {
+          "Type": 4,
+          "Name": "Story"
+        },
+        {
+          "Type": 4,
+          "Name": "Narrative"
+        },
+        {
+          "Type": 4,
+          "Name": "Narration"
+        }
+      ],
+      "Type": 4,
+      "Name": "Story Rich"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Leicht"
+        }
+      ],
+      "Type": 4,
+      "Name": "Casual"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Themen] Detective/mystery"
+        }
+      ],
+      "Type": 4,
+      "Name": "Detective"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "hunt"
+        }
+      ],
+      "Type": 4,
+      "Name": "Hunting"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "race"
+        },
+        {
+          "Type": 4,
+          "Name": "Track racing"
+        },
+        {
+          "Type": 4,
+          "Name": "Street racing"
+        }
+      ],
+      "Type": 4,
+      "Name": "Racing"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "drive"
+        }
+      ],
+      "Type": 4,
+      "Name": "Driving"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "fight"
+        }
+      ],
+      "Type": 4,
+      "Name": "Fighting"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "dialogue"
+        },
+        {
+          "Type": 4,
+          "Name": "Conversation"
+        }
+      ],
+      "Type": 4,
+      "Name": "Dialogue Heavy"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Gameplay feature: Optional permadeath / permanent death"
+        }
+      ],
+      "Type": 4,
+      "Name": "Perma Death"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Steam Workshop"
+        }
+      ],
+      "Type": 4,
+      "Name": "Moddable"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Contemporary"
+        }
+      ],
+      "Type": 4,
+      "Name": "Modern"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Animals: Rabbits / Hares"
+        },
+        {
+          "Type": 4,
+          "Name": "rabbit"
+        }
+      ],
+      "Type": 4,
+      "Name": "Animals"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "indie-game"
+        }
+      ],
+      "Type": 4,
+      "Name": "Indie"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Relaxed"
+        }
+      ],
+      "Type": 4,
+      "Name": "Relaxing"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Piracy"
+        }
+      ],
+      "Type": 4,
+      "Name": "Pirates"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Classes"
+        }
+      ],
+      "Type": 4,
+      "Name": "Class-Based"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Blood"
+        }
+      ],
+      "Type": 4,
+      "Name": "Gore"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "[Fahrzeuge] Space flight"
+        }
+      ],
+      "Type": 4,
+      "Name": "Space Sim"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Gameplay feature: Grid Inventory"
+        }
+      ],
+      "Type": 4,
+      "Name": "Inventory Management"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "tool"
+        }
+      ],
+      "Type": 4,
+      "Name": "Utilities"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Mods"
+        }
+      ],
+      "Type": 1,
+      "Name": "Workshop"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Tracked Controller Support"
+        }
+      ],
+      "Type": 1,
+      "Name": "VR Motion Controllers"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Controller Support"
+        }
+      ],
+      "Type": 1,
+      "Name": "Full Controller Support"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 1,
+          "Name": "Local Co-Op: 3 Players"
+        },
+        {
+          "Type": 1,
+          "Name": "Local Co-Op: 4 Players"
+        },
+        {
+          "Type": 1,
+          "Name": "Local Co-Op: 5 Players"
+        },
+        {
+          "Type": 1,
+          "Name": "Local Co-Op: 6 Players"
+        },
+        {
+          "Type": 1,
+          "Name": "Local Co-Op: 8 Players"
+        }
+      ],
+      "Type": 1,
+      "Name": "Local Co-Op: 3+ Players"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "simulator"
+        }
+      ],
+      "Type": 4,
+      "Name": "Simulation"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Roguelite"
+        }
+      ],
+      "Type": 4,
+      "Name": "Roguelike"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Dark Comedy"
+        }
+      ],
+      "Type": 4,
+      "Name": "Dark Humor"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Character Action Game"
+        }
+      ],
+      "Type": 4,
+      "Name": "Spectacle fighter"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "Wholesome"
+        }
+      ],
+      "Type": 4,
+      "Name": "Cozy"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "party"
+        }
+      ],
+      "Type": 4,
+      "Name": "party-game"
+    },
+    {
+      "SourceObjects": [
+        {
+          "Type": 4,
+          "Name": "nostalgia"
+        }
+      ],
+      "Type": 4,
+      "Name": "Retro"
+    }
+  ],
+  "PrefixControlConfirmDeletion": true,
+  "PrefixControlDisplayAddButton": true,
+  "PrefixControlDisplayDeleteButton": true,
+  "Prefixes": [],
+  "PrefixItemTypes": [],
+  "QuickAddCustomPath": "",
+  "QuickAddObjects": [],
+  "QuickAddShowDialog": true,
+  "QuickAddSingleMenuEntry": false,
+  "RemoveUnwantedOnMetadataUpdate": true,
+  "RenameConditionalActions": true,
+  "RenameMergeRules": true,
+  "RenameQuickAdd": true,
+  "RenameWhiteList": true,
+  "ShowTopPanelButton": true,
+  "ShowTopPanelSettingsButton": true,
+  "ShowUserScoreMenu": true,
+  "TypeConfigs": [
+    {
+      "HiddenAsUnused": false,
+      "RemoveUnusedItems": false,
+      "Selected": true,
+      "Type": 5
+    },
+    {
+      "HiddenAsUnused": false,
+      "RemoveUnusedItems": false,
+      "Selected": true,
+      "Type": 6
+    },
+    {
+      "HiddenAsUnused": false,
+      "RemoveUnusedItems": false,
+      "Selected": true,
+      "Type": 1
+    },
+    {
+      "HiddenAsUnused": false,
+      "RemoveUnusedItems": false,
+      "Selected": true,
+      "Type": 2
+    },
+    {
+      "HiddenAsUnused": false,
+      "RemoveUnusedItems": false,
+      "Selected": true,
+      "Type": 0
+    },
+    {
+      "HiddenAsUnused": false,
+      "RemoveUnusedItems": false,
+      "Selected": true,
+      "Type": 7
+    },
+    {
+      "HiddenAsUnused": false,
+      "RemoveUnusedItems": false,
+      "Selected": true,
+      "Type": 8
+    },
+    {
+      "HiddenAsUnused": false,
+      "RemoveUnusedItems": false,
+      "Selected": true,
+      "Type": 12
+    },
+    {
+      "HiddenAsUnused": false,
+      "RemoveUnusedItems": false,
+      "Selected": true,
+      "Type": 4
+    },
+    {
+      "HiddenAsUnused": false,
+      "RemoveUnusedItems": false,
+      "Selected": true,
+      "Type": 3
+    }
+  ],
+  "UnusedItemsWhiteList": [],
+  "UnwantedItems": [
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: "
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Companion App Co-Op"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: NSWI,PS4,PS5,XONE,XS"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PC (Microsoft Store Version)"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PC, PS5, PS4, XSX, NSWI, iOS and Android"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PC, XS"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PC,PS4"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PC,PS5"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PC,XONE,PS5"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PC,XS"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PS4,PS5,NSWI,PC,XS"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PS4,PS5,XONE,XS"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PS4,PS5,XS,XONE"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PS5,PS4,PC,XS,NSWI"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PS5,XS"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: Windows Store version"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: XONE,XS,PS4,PS5"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: XS"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: XS,NSWI,PS4,PS5,XONE"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: XS,PC"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: XS,PC,PS5,NSWI,PS4"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Downloadable Only"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: FREE"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Import"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Linux / Steam OS Compatible"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Nintendo Switch 2 Compatible"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: OSX Version Available"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: PlayStation VR Required"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: VR Enabled"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Xbox 360 Compatible"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Xbox One or Xbox Series Compatible"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Xbox Series Compatible"
+    },
+    {
+      "Type": 1,
+      "Name": "VR Collectibles"
+    },
+    {
+      "Type": 7,
+      "Name": "iPad"
+    },
+    {
+      "Type": 7,
+      "Name": "iPhone"
+    },
+    {
+      "Type": 7,
+      "Name": "Nintendo 64"
+    },
+    {
+      "Type": 7,
+      "Name": "Nintendo Entertainment System"
+    },
+    {
+      "Type": 7,
+      "Name": "Nintendo Game Boy"
+    },
+    {
+      "Type": 7,
+      "Name": "Nintendo Game Boy Advance"
+    },
+    {
+      "Type": 7,
+      "Name": "Nintendo SNES"
+    },
+    {
+      "Type": 7,
+      "Name": "PC (DOS)"
+    },
+    {
+      "Type": 7,
+      "Name": "PC-98"
+    },
+    {
+      "Type": 7,
+      "Name": "Sega CD"
+    },
+    {
+      "Type": 7,
+      "Name": "Sega Dreamcast"
+    },
+    {
+      "Type": 7,
+      "Name": "Sega Genesis"
+    },
+    {
+      "Type": 7,
+      "Name": "Sega Master System"
+    },
+    {
+      "Type": 7,
+      "Name": "Sega Saturn"
+    },
+    {
+      "Type": 7,
+      "Name": "Sony PlayStation"
+    },
+    {
+      "Type": 7,
+      "Name": "Stadia"
+    },
+    {
+      "Type": 2,
+      "Name": "RPG elements"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: Stadia"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: XONE,XS"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: XS,XONE,PS5"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PS4"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PS4,PS5,NSWI,XONE,XS"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PS4,XONE"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PS5, PS4, XSX, XONE, NSWI, iOS and Android"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: PS5,PS4,XONE,XS,NSWI"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: XONE, XS"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: XONE, XSX (both only with the Windows 10 Store version)"
+    },
+    {
+      "Type": 1,
+      "Name": "Co-Op Extras: Cross Platform with: XSX,XONE,PS5,NSWI,PS4"
+    },
+    {
+      "Type": 1,
+      "Name": "Achievements"
+    },
+    {
+      "Type": 1,
+      "Name": "Cloud Saves"
+    },
+    {
+      "Type": 1,
+      "Name": "Family Sharing"
+    },
+    {
+      "Type": 1,
+      "Name": "Leaderboards"
+    },
+    {
+      "Type": 1,
+      "Name": "Stats"
+    },
+    {
+      "Type": 1,
+      "Name": "Trading Cards"
+    },
+    {
+      "Type": 1,
+      "Name": "Valve Anti-Cheat Enabled"
+    },
+    {
+      "Type": 1,
+      "Name": "In-App Purchases"
+    },
+    {
+      "Type": 1,
+      "Name": "Remote Play On Tablet"
+    },
+    {
+      "Type": 1,
+      "Name": "Stereo Sound"
+    },
+    {
+      "Type": 1,
+      "Name": "Surround Sound"
+    },
+    {
+      "Type": 1,
+      "Name": "Input: DualSense adaptive trigger support"
+    },
+    {
+      "Type": 1,
+      "Name": "Playable Without Timed Input"
+    },
+    {
+      "Type": 1,
+      "Name": "Einblendungen"
+    },
+    {
+      "Type": 1,
+      "Name": "Spieldemo"
+    },
+    {
+      "Type": 4,
+      "Name": "Steam Trading Cards"
+    },
+    {
+      "Type": 4,
+      "Name": "online"
+    },
+    {
+      "Type": 4,
+      "Name": "cloud saves"
+    },
+    {
+      "Type": 4,
+      "Name": "controller support"
+    },
+    {
+      "Type": 4,
+      "Name": "No Cloud Saves"
+    },
+    {
+      "Type": 4,
+      "Name": "stats"
+    },
+    {
+      "Type": 4,
+      "Name": "windows"
+    },
+    {
+      "Type": 4,
+      "Name": "tablet"
+    },
+    {
+      "Type": 4,
+      "Name": "Captions available"
+    },
+    {
+      "Type": 4,
+      "Name": "Commentary available"
+    },
+    {
+      "Type": 4,
+      "Name": "Cross-Platform Multiplayer"
+    },
+    {
+      "Type": 4,
+      "Name": "In-App Purchases"
+    },
+    {
+      "Type": 4,
+      "Name": "Remote Play on TV"
+    },
+    {
+      "Type": 4,
+      "Name": "Steam Turn Notifications"
+    },
+    {
+      "Type": 4,
+      "Name": "Valve Anti-Cheat enabled"
+    },
+    {
+      "Type": 4,
+      "Name": "One-time game purchase"
+    },
+    {
+      "Type": 4,
+      "Name": "Amazon Luna"
+    },
+    {
+      "Type": 4,
+      "Name": "phone"
+    },
+    {
+      "Type": 4,
+      "Name": "Nur Auf GOG"
+    },
+    {
+      "Type": 4,
+      "Name": "Good Old Game"
+    },
+    {
+      "Type": 4,
+      "Name": "Games for Windows Live releases"
+    },
+    {
+      "Type": 4,
+      "Name": "Games pulled from digital storefronts"
+    },
+    {
+      "Type": 4,
+      "Name": "in development"
+    },
+    {
+      "Type": 4,
+      "Name": "exclusive"
+    },
+    {
+      "Type": 4,
+      "Name": "true exclusive"
+    },
+    {
+      "Type": 4,
+      "Name": "None"
+    },
+    {
+      "Type": 4,
+      "Name": "EA Classics releases"
+    },
+    {
+      "Type": 4,
+      "Name": "EA Hit-Parad releases"
+    },
+    {
+      "Type": 4,
+      "Name": "Game of the Year releases"
+    },
+    {
+      "Type": 4,
+      "Name": "BestSeller Series (Cendant / Havas / Vivendi Universal) releases"
+    },
+    {
+      "Type": 4,
+      "Name": "Green Pepper releases"
+    },
+    {
+      "Type": 4,
+      "Name": "PlayStation 3 Platinum Range releases"
+    },
+    {
+      "Type": 4,
+      "Name": "Software Pyramide releases"
+    },
+    {
+      "Type": 4,
+      "Name": "Ubisoft eXclusive releases"
+    },
+    {
+      "Type": 4,
+      "Name": "White Label releases"
+    },
+    {
+      "Type": 4,
+      "Name": "Xbox Best of Platinum Hits releases"
+    },
+    {
+      "Type": 4,
+      "Name": "Xbox Platinum Hits releases"
+    },
+    {
+      "Type": 4,
+      "Name": "PC Gamer Presents games"
+    },
+    {
+      "Type": 4,
+      "Name": "Japanese PlayStation 3 games with full English support"
+    },
+    {
+      "Type": 4,
+      "Name": "Video games turned into board / card games"
+    },
+    {
+      "Type": 4,
+      "Name": "Licensed"
+    },
+    {
+      "Type": 4,
+      "Name": "Licensed title: Athletes"
+    },
+    {
+      "Type": 4,
+      "Name": "3D Engine: id Tech 3 with ÜberTools"
+    },
+    {
+      "Type": 4,
+      "Name": "[Spiel-Engine] Unity 2018"
+    },
+    {
+      "Type": 4,
+      "Name": "Game Engine: Jazz Jackrabbit 2"
+    },
+    {
+      "Type": 4,
+      "Name": "Sound engine: AIL/Miles Sound System"
+    },
+    {
+      "Type": 4,
+      "Name": "Game feature: In-game screenshot capture"
+    },
+    {
+      "Type": 4,
+      "Name": "[Spiel-Engine] id Tech 1"
+    },
+    {
+      "Type": 4,
+      "Name": "[Spiel-Engine] id Tech 3"
+    },
+    {
+      "Type": 4,
+      "Name": "[Spiel-Engine] Recoil Engine"
+    },
+    {
+      "Type": 4,
+      "Name": "[Spiel-Engine] Unreal Engine 3"
+    },
+    {
+      "Type": 4,
+      "Name": "Game Engine: Ego Game Technology Engine"
+    },
+    {
+      "Type": 4,
+      "Name": "Game Engine: Unity"
+    },
+    {
+      "Type": 4,
+      "Name": "Middleware: Bink Video"
+    },
+    {
+      "Type": 4,
+      "Name": "SCUMM"
+    },
+    {
+      "Type": 4,
+      "Name": "Physical Bonus Content: Making-of / behind-the-scenes footage"
+    },
+    {
+      "Type": 4,
+      "Name": "Physical Bonus Content: World Map"
+    },
+    {
+      "Type": 4,
+      "Name": "Setting: Country - France"
+    },
+    {
+      "Type": 4,
+      "Name": "Setting: Country - Norway"
+    },
+    {
+      "Type": 4,
+      "Name": "Setting: Country - Croatia"
+    },
+    {
+      "Type": 4,
+      "Name": "Gameplay feature: Minefield traversal"
+    },
+    {
+      "Type": 4,
+      "Name": "Gameplay feature: Alchemy"
+    },
+    {
+      "Type": 4,
+      "Name": "Gameplay feature: Armor / weapon sets"
+    },
+    {
+      "Type": 4,
+      "Name": "Gameplay feature: Auto-mapping"
+    },
+    {
+      "Type": 4,
+      "Name": "Gameplay feature: Character development - Skill distribution"
+    },
+    {
+      "Type": 4,
+      "Name": "Gameplay feature: Controllable pet companions"
+    },
+    {
+      "Type": 4,
+      "Name": "Gameplay feature: New Game+"
+    },
+    {
+      "Type": 4,
+      "Name": "Automobile: BMW Z4"
+    },
+    {
+      "Type": 4,
+      "Name": "Automobile: Ford RS200"
+    },
+    {
+      "Type": 4,
+      "Name": "Automobile: MG Metro 6R4"
+    },
+    {
+      "Type": 4,
+      "Name": "Automobile: Mitsubishi Eclipse"
+    },
+    {
+      "Type": 4,
+      "Name": "Automobile: Mitsubishi Lancer"
+    },
+    {
+      "Type": 4,
+      "Name": "Automobile: Nissan 350Z"
+    },
+    {
+      "Type": 4,
+      "Name": "Automobile: Subaru Impreza"
+    },
+    {
+      "Type": 4,
+      "Name": "Automobile"
+    },
+    {
+      "Type": 4,
+      "Name": "Fantasy creatures: Golems"
+    },
+    {
+      "Type": 4,
+      "Name": "Dungeons & Dragons Campaign Setting: Forgotten Realms"
+    },
+    {
+      "Type": 4,
+      "Name": "Theme: Christmas"
+    },
+    {
+      "Type": 4,
+      "Name": "[Themen] Classical"
+    },
+    {
+      "Type": 4,
+      "Name": "[Themen] Europe"
+    },
+    {
+      "Type": 4,
+      "Name": "[Themen] Pre-Columbian Americas"
+    },
+    {
+      "Type": 4,
+      "Name": "[Themen] Victorian"
+    },
+    {
+      "Type": 4,
+      "Name": "Fallout games"
+    },
+    {
+      "Type": 4,
+      "Name": "Batman"
+    },
+    {
+      "Type": 4,
+      "Name": "battle"
+    },
+    {
+      "Type": 4,
+      "Name": "ancient"
+    },
+    {
+      "Type": 4,
+      "Name": "character"
+    },
+    {
+      "Type": 4,
+      "Name": "hero"
+    },
+    {
+      "Type": 4,
+      "Name": "weapons"
+    },
+    {
+      "Type": 4,
+      "Name": "art"
+    },
+    {
+      "Type": 4,
+      "Name": "balance"
+    },
+    {
+      "Type": 4,
+      "Name": "beer"
+    },
+    {
+      "Type": 4,
+      "Name": "blocks"
+    },
+    {
+      "Type": 4,
+      "Name": "bundle"
+    },
+    {
+      "Type": 4,
+      "Name": "castle"
+    },
+    {
+      "Type": 4,
+      "Name": "challenge"
+    },
+    {
+      "Type": 4,
+      "Name": "characters"
+    },
+    {
+      "Type": 4,
+      "Name": "coins"
+    },
+    {
+      "Type": 4,
+      "Name": "community"
+    },
+    {
+      "Type": 4,
+      "Name": "construction"
+    },
+    {
+      "Type": 4,
+      "Name": "crash"
+    },
+    {
+      "Type": 4,
+      "Name": "cube"
+    },
+    {
+      "Type": 4,
+      "Name": "destroy"
+    },
+    {
+      "Type": 4,
+      "Name": "duel"
+    },
+    {
+      "Type": 4,
+      "Name": "enemy"
+    },
+    {
+      "Type": 4,
+      "Name": "evil"
+    },
+    {
+      "Type": 4,
+      "Name": "fall"
+    },
+    {
+      "Type": 4,
+      "Name": "food"
+    },
+    {
+      "Type": 4,
+      "Name": "friends"
+    },
+    {
+      "Type": 4,
+      "Name": "fun"
+    },
+    {
+      "Type": 4,
+      "Name": "gold"
+    },
+    {
+      "Type": 4,
+      "Name": "gun"
+    },
+    {
+      "Type": 4,
+      "Name": "hell"
+    },
+    {
+      "Type": 4,
+      "Name": "nightmare"
+    },
+    {
+      "Type": 4,
+      "Name": "occult"
+    },
+    {
+      "Type": 4,
+      "Name": "pack"
+    },
+    {
+      "Type": 4,
+      "Name": "plants"
+    },
+    {
+      "Type": 4,
+      "Name": "police"
+    },
+    {
+      "Type": 4,
+      "Name": "secrets"
+    },
+    {
+      "Type": 4,
+      "Name": "shape"
+    },
+    {
+      "Type": 4,
+      "Name": "spider"
+    },
+    {
+      "Type": 4,
+      "Name": "spirit"
+    },
+    {
+      "Type": 4,
+      "Name": "square"
+    },
+    {
+      "Type": 4,
+      "Name": "text"
+    },
+    {
+      "Type": 4,
+      "Name": "tv-series"
+    },
+    {
+      "Type": 4,
+      "Name": "waves"
+    },
+    {
+      "Type": 4,
+      "Name": "wood"
+    },
+    {
+      "Type": 4,
+      "Name": "youtube"
+    },
+    {
+      "Type": 4,
+      "Name": "car"
+    },
+    {
+      "Type": 4,
+      "Name": "pacific"
+    },
+    {
+      "Type": 4,
+      "Name": "pacific ocean"
+    },
+    {
+      "Type": 4,
+      "Name": "pacific-islands"
+    },
+    {
+      "Type": 4,
+      "Name": "pacific-theater"
+    },
+    {
+      "Type": 4,
+      "Name": "tarawa atoll"
+    },
+    {
+      "Type": 4,
+      "Name": "us marines"
+    },
+    {
+      "Type": 4,
+      "Name": "Africa"
+    },
+    {
+      "Type": 4,
+      "Name": "America"
+    },
+    {
+      "Type": 4,
+      "Name": "North America"
+    },
+    {
+      "Type": 4,
+      "Name": "Europe"
+    },
+    {
+      "Type": 4,
+      "Name": "Mountains"
+    },
+    {
+      "Type": 4,
+      "Name": "Monsters"
+    },
+    {
+      "Type": 4,
+      "Name": "Drama"
+    },
+    {
+      "Type": 4,
+      "Name": "Movie"
+    },
+    {
+      "Type": 4,
+      "Name": "Masterpiece"
+    },
+    {
+      "Type": 4,
+      "Name": "strategy-action"
+    },
+    {
+      "Type": 4,
+      "Name": "strategy-puzzle"
+    },
+    {
+      "Type": 2,
+      "Name": "1st-person"
+    },
+    {
+      "Type": 2,
+      "Name": "Behind view"
+    },
+    {
+      "Type": 2,
+      "Name": "Fantasy"
+    },
+    {
+      "Type": 2,
+      "Name": "Compilation"
+    },
+    {
+      "Type": 2,
+      "Name": "Echtzeit"
+    },
+    {
+      "Type": 2,
+      "Name": "First-Person"
+    },
+    {
+      "Type": 2,
+      "Name": "Historisch"
+    },
+    {
+      "Type": 5,
+      "Name": "CERO RP"
+    },
+    {
+      "Type": 5,
+      "Name": "ESRB M"
+    },
+    {
+      "Type": 5,
+      "Name": "ClassInd 14"
+    },
+    {
+      "Type": 5,
+      "Name": "CERO Z"
+    },
+    {
+      "Type": 5,
+      "Name": "OFLC MA15+"
+    },
+    {
+      "Type": 5,
+      "Name": "ESRB RP-M+"
+    },
+    {
+      "Type": 5,
+      "Name": "ESRB E"
+    },
+    {
+      "Type": 5,
+      "Name": "OFLC M"
+    },
+    {
+      "Type": 5,
+      "Name": "ESRB E10+"
+    },
+    {
+      "Type": 5,
+      "Name": "ACB MA15"
+    },
+    {
+      "Type": 5,
+      "Name": "ESRB RP-T+"
+    },
+    {
+      "Type": 5,
+      "Name": "GRAC 18"
+    },
+    {
+      "Type": 5,
+      "Name": "USK ALL"
+    },
+    {
+      "Type": 5,
+      "Name": "GRAC TESTING"
+    },
+    {
+      "Type": 5,
+      "Name": "ClassInd 16"
+    },
+    {
+      "Type": 5,
+      "Name": "ClassInd G"
+    },
+    {
+      "Type": 5,
+      "Name": "USK 18"
+    },
+    {
+      "Type": 5,
+      "Name": "ESRB T"
+    },
+    {
+      "Type": 5,
+      "Name": "ClassInd 18"
+    },
+    {
+      "Type": 5,
+      "Name": "OFLC RP"
+    },
+    {
+      "Type": 5,
+      "Name": "ESRB RP"
+    },
+    {
+      "Type": 5,
+      "Name": "OFLC PG"
+    },
+    {
+      "Type": 5,
+      "Name": "USK 12"
+    },
+    {
+      "Type": 5,
+      "Name": "GRAC 12"
+    },
+    {
+      "Type": 5,
+      "Name": "GRAC 15"
+    },
+    {
+      "Type": 4,
+      "Name": "Steam Achievements"
+    },
+    {
+      "Type": 4,
+      "Name": "Steam Cloud"
+    },
+    {
+      "Type": 4,
+      "Name": "Full controller support"
+    },
+    {
+      "Type": 2,
+      "Name": "Action"
+    },
+    {
+      "Type": 2,
+      "Name": "Casual"
+    },
+    {
+      "Type": 2,
+      "Name": "Massively Multiplayer"
+    },
+    {
+      "Type": 2,
+      "Name": "Werkzeuge"
+    },
+    {
+      "Type": 4,
+      "Name": "Family Sharing"
+    },
+    {
+      "Type": 4,
+      "Name": "Remote Play Together"
+    },
+    {
+      "Type": 4,
+      "Name": "Steam Leaderboards"
+    },
+    {
+      "Type": 4,
+      "Name": "Kickstarter"
+    },
+    {
+      "Type": 4,
+      "Name": "overlay"
+    },
+    {
+      "Type": 4,
+      "Name": "hd"
+    },
+    {
+      "Type": 4,
+      "Name": "graphics"
+    },
+    {
+      "Type": 4,
+      "Name": "village"
+    },
+    {
+      "Type": 4,
+      "Name": "boss"
+    },
+    {
+      "Type": 4,
+      "Name": "bug"
+    },
+    {
+      "Type": 4,
+      "Name": "bus"
+    },
+    {
+      "Type": 4,
+      "Name": "chaos"
+    },
+    {
+      "Type": 4,
+      "Name": "collect"
+    },
+    {
+      "Type": 4,
+      "Name": "fly"
+    },
+    {
+      "Type": 4,
+      "Name": "green"
+    },
+    {
+      "Type": 4,
+      "Name": "jumping"
+    },
+    {
+      "Type": 4,
+      "Name": "key"
+    },
+    {
+      "Type": 4,
+      "Name": "map"
+    },
+    {
+      "Type": 4,
+      "Name": "match"
+    },
+    {
+      "Type": 4,
+      "Name": "memory"
+    },
+    {
+      "Type": 4,
+      "Name": "minesweeper"
+    },
+    {
+      "Type": 4,
+      "Name": "night"
+    },
+    {
+      "Type": 4,
+      "Name": "radio"
+    },
+    {
+      "Type": 4,
+      "Name": "road"
+    },
+    {
+      "Type": 4,
+      "Name": "rush"
+    },
+    {
+      "Type": 4,
+      "Name": "terror"
+    },
+    {
+      "Type": 4,
+      "Name": "traffic"
+    },
+    {
+      "Type": 4,
+      "Name": "travel"
+    },
+    {
+      "Type": 4,
+      "Name": "unique"
+    },
+    {
+      "Type": 0,
+      "Name": "Aufräumen"
+    }
+  ],
+  "WriteDebugLog": false
+}
