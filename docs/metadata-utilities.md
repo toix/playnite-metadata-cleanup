@@ -75,7 +75,7 @@ The add-on has no main-menu entry for these; all sit in the game context menu un
 - **No chains:** rules run once per run, alphabetically, not recursively (add-on wiki, Merge Rules page). A value that is a source in one rule and a target in another gives unpredictable results.
 - **Unused values:** after a merge, sources that no game uses any more are deleted from the database (`MergeAction.FollowUp()`), and a dialog lists them ("Folgende nicht verwendete Metadatenelemente wurden entfernt"). After a removal, unwanted values no game uses are deleted too (`RemoveUnwantedAction.FollowUp()`). The next import creates them again when a source delivers them.
 - **Remove unwanted** looks up the IDs of the listed values once per session and does not refresh them (`RemoveUnwantedAction.Prepare()` uses `Id`, code). Whether a stale ID ever skips a value is unverified.
-- **Target already on the game:** merge sources that survive a run sit mostly on games that already carry the target: 9 of 14 leftovers in the check of 2026-12-31, and "world-war-2" and "historical events" through every run (seen). The code (`MergeRule.Merge()`) shows no reason for it; the cause is unverified.
+- **Target already on the game:** merge sources that survive a run sit mostly on games that already carry the target: 9 of 14 leftovers in the check of 2026-12-31, and "world-war-2" and "historical events" through several runs (seen). The code (`MergeRule.Merge()`) shows no reason for it; the cause is unverified. A further "Aufräumen" run removed them: all 14 and both stubborn values (seen).
 
 ## Settings screen
 

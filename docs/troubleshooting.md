@@ -27,7 +27,7 @@ Every problem met in this library, with cause and solution. Background: [Metadat
 | No menu entry runs all conditional actions | The add-on lists each action by name under "Bedingte Aktionen" | Use the "Aufräumen" run, which runs all of them |
 | Four menu runs per pass are too much work | Merge, remove and each action are separate entries | Assign the category "Aufräumen" (on the unwanted list): one dialog runs everything and removes the category again |
 | A "remove unwanted" run left 76 visible games untouched; a second run cleaned them | Unknown; the selection may not have held those games. Unverified | Run again, then check |
-| A few merge sources survive a run (14 leftovers in the check of 2026-12-31, 9 of them on games that already have the target) | Unknown; `MergeRule.Merge()` shows no reason. Unverified | Run "Aufräumen" or "Metadaten zusammenführen" again on all games, then check; leave single stubborn cases |
+| A few merge sources survive a run (14 leftovers in the check of 2026-12-31, 9 of them on games that already have the target) | Unknown; `MergeRule.Merge()` shows no reason. Unverified | Run "Aufräumen" again ([Workflow](workflow.md) → 5), then check. A second run removed all 14 (seen) |
 | A dialog lists deleted "nicht verwendete Metadatenelemente" | After merging, the add-on deletes sources no game uses any more | Harmless; imports create the values again when a source delivers them. The deleted DuplicateHider helper tags ([DH] Aufgedeckt, Hoch, Niedrig) are expected to come back when DuplicateHider needs them (unverified) |
 
 ## Config and install
