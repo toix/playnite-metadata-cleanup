@@ -46,6 +46,6 @@ Every problem met in this library, with cause and solution. Background: [Metadat
 
 | Problem | Cause | Solution |
 |---|---|---|
-| Entries that are no games (fonts, film, tools, DLC, demos) | Store libraries import everything you own | Delete with "add to import exclusion list", or hide. Still in the library: DSX, SteamVR, The Witcher 3 REDkit, GizmoVR Video Player, OVR Advanced Settings, The Gamers: Director's Cut, RACE 07 - Formula RaceRoom Add-On, six Fallout: New Vegas DLC |
+| Entries that are no games (fonts, film, tools, DLC, demos) | Store libraries import everything you own | Delete with "add to import exclusion list", or hide; keep tools you use (DSX stays on purpose). Candidates still in the library: SteamVR, The Witcher 3 REDkit, GizmoVR Video Player, OVR Advanced Settings, The Gamers: Director's Cut, RACE 07 - Formula RaceRoom Add-On |
 | A game gets no metadata at all | Its title doesn't match any source ("Baldur's Gate: Die Saga", "Call of Duty: Black Ops II - Zombies") | Rename it to the store title and download metadata for that game only |
 | A tag filter shows a game without that play mode | Steam tags are user votes and can come from console versions | Check single games before relying on them; no rule fixes this |

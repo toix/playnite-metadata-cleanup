@@ -36,6 +36,7 @@ Decisions made this way:
 | Futuristic, Science Fiction (Sci-Fi) | keep | near-future style (Watch Dogs, Beat Saber) versus the sci-fi genre |
 | FPS, Third-Person Shooter, 2D/3D Platformer, Survival Horror, Psychological Horror, Puzzle Platformer, Action RPG | keep | subgenres; high overlap with the parent is expected |
 | Building / Base Building, Hack and Slash / Beat 'em up, Shoot 'Em Up / Bullet Hell, Gore / Violent, Choices Matter / Multiple Endings, Real-time / Real-Time with Pause | keep | different meanings |
+| [GOG] Game with issues | keep, not on the unwanted list | marks GOG games with known problems; useful as a filter |
 
 ## Play-mode filters
 

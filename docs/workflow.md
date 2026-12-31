@@ -12,7 +12,7 @@ This needs WSL's Windows interop, which starts `cmd.exe`. Without it, set `PLAYN
 
 | File or folder | Holds |
 |---|---|
-| `dist/metadata-utilities-config.json` | The installed config, ready to share: a complete Metadata Utilities `config.json`. `install-config.sh` updates it after each install |
+| `dist/ExtensionsData/485ab5f0-bfb1-4c17-93cc-20d8338673be/config.json` | The installed config, ready to share: a complete Metadata Utilities `config.json`, in the same folder path as under `%AppData%\Playnite`. `install-config.sh` updates it after each install |
 | `rules.txt` | Every merge rule with class (fixed, safe, doubtful), type, target, sources and reason. Documentation only: the config is the source of truth |
 | `apply_round3.py` | Template for a change round: reads `tmp/merge-config.installed.json`, changes it, checks it and writes `tmp/merge-config.new.json` |
 | `install-config.sh` | Copies `tmp/merge-config.new.json` over the live config |
@@ -99,11 +99,11 @@ Merge, remove and actions run on their own for every game the import changes. Af
 
 ## Using the shared config in another Playnite
 
-`dist/metadata-utilities-config.json` is a complete Metadata Utilities `config.json`: merge rules, unwanted list, conditional actions and the add-on's other settings. It replaces the target's own Metadata Utilities settings.
+`dist/ExtensionsData/485ab5f0-bfb1-4c17-93cc-20d8338673be/config.json` is a complete Metadata Utilities `config.json`: merge rules, unwanted list, conditional actions and the add-on's other settings. It replaces the target's own Metadata Utilities settings.
 
 1. Install Metadata Utilities in Playnite, then close Playnite fully.
 2. Back up `%AppData%\Playnite\ExtensionsData\485ab5f0-bfb1-4c17-93cc-20d8338673be\config.json`.
-3. Copy `dist/metadata-utilities-config.json` over it.
+3. Copy the `config.json` from `dist/ExtensionsData/485ab5f0-bfb1-4c17-93cc-20d8338673be/` over it. [README.md](../README.md) has the steps for Windows users.
 4. Start Playnite and do one run on all games (step 5). Rules for values the library doesn't have do nothing.
 
 The rules fit libraries that use the metadata sources in [Playnite](playnite.md) → Metadata download; other sources bring spellings the rules don't know.

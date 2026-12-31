@@ -1,6 +1,6 @@
 # Playnite metadata cleanup
 
-Consistent filters for genres, tags and features in a Playnite library, with as few merge rules as possible. The Playnite add-on Metadata Utilities does the merging and removing; this project holds the rule set, the scripts and the docs. Library copies, backups and other local files go to `tmp/`, which git ignores. `dist/metadata-utilities-config.json` is the installed config, ready to share ([Workflow](docs/workflow.md) → Using the shared config in another Playnite).
+Consistent filters for genres, tags and features in a Playnite library, with as few merge rules as possible. The Playnite add-on Metadata Utilities does the merging and removing; this project holds the rule set, the scripts and the docs. Library copies, backups and other local files go to `tmp/`, which git ignores. `dist/ExtensionsData/485ab5f0-bfb1-4c17-93cc-20d8338673be/config.json` is the installed config, ready to share ([Workflow](docs/workflow.md) → Using the shared config in another Playnite).
 
 ## Safety
 
